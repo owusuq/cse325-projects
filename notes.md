@@ -1,51 +1,48 @@
 # CSE 325 - Week 01 Notes
 
-## Part 1: Web API Evidence
+## Part 1: Web API - Pizza CRUD Evidence
 
-### Pizza List (GET /pizza) - 200 OK
-1 Classic Italian    False
-2 Veggie             True
-3 Pepperoni          False
-4 BBQ Chicken        False  ← added record
+### GET all pizzas (Status: 200 OK)
+id  name              isGlutenFree
+1   Classic Italian   False
+2   Veggie            True
+3   Pepperoni         False
+4   BBQ Chicken       False
 
-### POST /pizza - 201 Created
-5 Hawaiian           False
+### POST - Add Hawaiian pizza (Status: 201 Created)
+Request body: {"name":"Hawaiian","isGlutenFree":false}
+Response: id=5, name=Hawaiian, isGlutenFree=False
 
-### PUT /pizza/1 - 204 No Content
-Updated pizza #1 name to "Classic Italian Updated"
+### PUT - Update pizza/1 (Status: 204 No Content)
+Request body: {"id":1,"name":"Classic Italian Updated","isGlutenFree":false}
 
-### DELETE /pizza/2 - 204 No Content
-Deleted Veggie pizza (id 2)
+### DELETE - Delete pizza/2 (Status: 204 No Content)
+URI: http://localhost:5058/pizza/2
+
+---
 
 ## Part 2: Sales Summary Function
 
-```csharp
-static void GenerateSalesSummary(string salesFolder)
+void GenerateSalesReport(string salesFolder)
 {
-    string[] salesFiles = Directory.GetFiles(salesFolder, "*.txt", SearchOption.AllDirectories);
-    decimal totalSales = 0;
+    var files = FindFiles(salesFolder);
+    double totalSales = 0;
+    var report = new StringBuilder();
     var details = new StringBuilder();
 
-    foreach (string filePath in salesFiles)
+    foreach (string file in files)
     {
-        string fileName = Path.GetFileName(filePath);
-        string storeName = Path.GetFileName(Path.GetDirectoryName(filePath)!);
-        decimal fileTotal = 0;
-
-        foreach (string line in File.ReadLines(filePath))
-        {
-            if (decimal.TryParse(line.Trim(), out decimal amount))
-                fileTotal += amount;
-        }
-
+        string salesJson = File.ReadAllText(file);
+        var sales = JsonSerializer.Deserialize<List<double>>(salesJson);
+        double fileTotal = sales != null ? sales.Sum() : 0;
         totalSales += fileTotal;
-        details.AppendLine($"  {storeName}/{fileName}: {fileTotal.ToString("C")}");
+        string fileName = Path.GetFileName(file);
+        details.AppendLine("  " + fileName + ": " + fileTotal.ToString("C"));
     }
 
-    var report = new StringBuilder();
     report.AppendLine("Sales Summary");
     report.AppendLine("----------------------------");
-    report.AppendLine($" Total Sales: {totalSales.ToString("C")}");
+    report.AppendLine(" Total Sales: " + totalSales.ToString("C"));
     report.AppendLine();
     report.AppendLine(" Details:");
     report.Append(details);
@@ -54,4 +51,3 @@ static void GenerateSalesSummary(string salesFolder)
     File.WriteAllText(reportPath, report.ToString());
     Console.WriteLine(report.ToString());
 }
-```

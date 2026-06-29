@@ -1,0 +1,7 @@
+Sales Summary
+----------------------------
+ Total Sales: $9,902.00
+
+ Details:
+  sales1.json: $6,701.25
+  sales2.json: $3,200.75
