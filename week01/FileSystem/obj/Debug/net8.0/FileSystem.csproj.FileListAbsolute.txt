@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\bin\Debug\net8.0\FileSystem.exe
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\bin\Debug\net8.0\FileSystem.deps.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\bin\Debug\net8.0\FileSystem.runtimeconfig.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\bin\Debug\net8.0\FileSystem.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\bin\Debug\net8.0\FileSystem.pdb
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.sourcelink.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\refint\FileSystem.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.pdb
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\FileSystem.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\FileSystem\obj\Debug\net8.0\ref\FileSystem.dll

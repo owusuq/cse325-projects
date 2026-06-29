@@ -1,0 +1,15 @@
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\bin\Debug\net8.0\HelloWorld.exe
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\bin\Debug\net8.0\HelloWorld.deps.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\bin\Debug\net8.0\HelloWorld.runtimeconfig.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\bin\Debug\net8.0\HelloWorld.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\bin\Debug\net8.0\HelloWorld.pdb
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.sourcelink.json
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\refint\HelloWorld.dll
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.pdb
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\HelloWorld.genruntimeconfig.cache
+C:\Users\Administrator\Desktop\cse325-projects\week01\HelloWorld\obj\Debug\net8.0\ref\HelloWorld.dll

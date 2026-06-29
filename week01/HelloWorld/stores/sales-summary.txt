@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+ Total Sales: $20,817.00
+
+ Details:
+  la/sales.txt: $7,040.50
+  nyc/sales.txt: $9,100.75
+  sf/sales.txt: $4,675.75
