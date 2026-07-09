@@ -29,3 +29,9 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+/* Improve styling: add padding to all form inputs throughout the app */
+input.form-control,
+select.form-select,
+textarea.form-control {
+  padding: 10px 14px;
+}
